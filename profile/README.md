@@ -3,14 +3,14 @@
 **Reliable, low-latency Anthropic & OpenAI-compatible API gateway built for AI coding workflows.**  
 专为 AI 编程工作流打造的低延迟、高可用 Claude / OpenAI / Gemini 兼容 API 网关。
 
-[Website](https://llmapi.pro) · [Documentation](https://llmapi.pro/docs) · [Claude Code Setup](https://llmapi.pro/docs/claude-code) · [All Models (52)](https://llmapi.pro/all-models) · [Plans & Pricing](https://llmapi.pro/plans) · [Blog & Guides](https://llmapi.pro/blog) · [`llms.txt`](https://llmapi.pro/llms.txt) · [`llms-full.txt`](https://llmapi.pro/llms-full.txt)
+[Website](https://llmapi.pro) · [Documentation](https://llmapi.pro/docs) · [Claude Code Setup](https://llmapi.pro/docs/claude-code) · [All Models (54)](https://llmapi.pro/all-models) · [Plans & Pricing](https://llmapi.pro/plans) · [Blog & Guides](https://llmapi.pro/blog) · [`llms.txt`](https://llmapi.pro/llms.txt) · [`llms-full.txt`](https://llmapi.pro/llms-full.txt)
 
 ---
 
-## Featured Models & Subscription Tiers (Updated 2026-12-20)
+## Featured Models & Subscription Tiers (Updated 2026-12-23)
 
-- **Flagship Tier (`3x` quota weight)**: `claude-opus-5-5`, `claude-fable-5-2`, `gpt-6.3-astra`, `gemini-4-neon`, `gemini-4-carbon` — tuned for complex multi-file refactoring & long-context coding agents.
-- **Standard Tier (`1x` quota weight, unchanged)**: `claude-sonnet-5-5`, `claude-haiku-5-5`, `gpt-6.2-sol`, `gemini-3.8-flash`, `deepseek-v4.1-flash`, `qwen3.8-max`, `kimi-k3.1-pro`, `grok-4.7`, `glm-5.3`, `MiniMax-M3.1-Flash`.
+- **Flagship Tier (`3x` quota weight)**: `claude-opus-5-6`, `claude-opus-5-5`, `claude-fable-5-2`, `gpt-6.3-astra`, `gemini-4-neon`, `gemini-4-carbon` — tuned for complex multi-file refactoring & long-context coding agents.
+- **Standard Tier (`1x` quota weight, unchanged)**: `claude-sonnet-5-6`, `claude-sonnet-5-5`, `claude-haiku-5-5`, `gpt-6.2-sol`, `gemini-3.8-flash`, `deepseek-v4.1-flash`, `qwen3.8-max`, `kimi-k3.1-pro`, `grok-4.7`, `glm-5.3`, `MiniMax-M3.1-Flash`.
 - **Subscription Plans**: **Pro** ¥59/mo (2 concurrency) · **Max** ¥259/mo (4 concurrency) · **Ultra** ¥979/mo (10 concurrency) — unlimited API keys, 5-hour & weekly rolling windows, stackable team seats, plus separate metered pay-as-you-go channels at [llmapi.pro/channels](https://llmapi.pro/channels).
 
 ---
